@@ -1,0 +1,165 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: black; /* Black background */
+    color: #fff;
+}
+
+/* Page Shifting */
+.page {
+    display: none;
+    text-align: center;
+    width: 100%;
+}
+
+.page.active {
+    display: block;
+}
+
+/* User Page */
+#userPage h1 {
+    margin-bottom: 10px;
+}
+
+#userForm input,
+#userForm button {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    width: 250px;
+}
+
+#userForm button {
+    background: green;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#userForm button:hover {
+    background: lightgreen;
+}
+
+/* Tracker Dashboard */
+.dashboard {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    max-width: 500px;
+    margin: auto;
+}
+
+.balance h3 {
+    margin-top: 10px;
+}
+
+/* Expense Form */
+.expenseForm input,
+.expenseForm select {
+    margin: 8px auto;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    width: 250px;
+    display: block;
+}
+
+.expenseForm button {
+    background: #ff4081;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    transition: 0.3s;
+}
+
+.expenseForm button:hover {
+    background: #e73370;
+}
+
+/* Expense List */
+.expenseList ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.expenseList li {
+    padding: 6px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 5px;
+    border-radius: 6px;
+}
+
+/* Character & Speech Bubble */
+.character {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    text-align: center;
+    animation: float 2s ease-in-out infinite alternate;
+}
+
+.character img {
+    width: 400px;
+    height: 500px;
+}
+
+/* Neon Speech Bubble */
+#speechBubble {
+    background: #111; /* Dark bubble */
+    color: #00ffea; /* Neon text */
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    max-width: 180px;
+    text-align: center;
+    box-shadow: 0 0 10px #00ffea, 0 0 20px #00ffea, 0 0 30px #00ffea; /* Neon glow */
+    animation: fadeIn 0.5s ease-in-out, glow 1.5s infinite alternate;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes glow {
+    from {
+        box-shadow: 0 0 10px #00ffea, 0 0 20px #00ffea, 0 0 30px #00ffea;
+    }
+    to {
+        box-shadow: 0 0 20px #00ffea, 0 0 30px #00ffea, 0 0 40px #00ffea;
+    }
+}
+
+/* Floating animation for character */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    100% {
+        transform: translateY(-10px);
+    }
+}
